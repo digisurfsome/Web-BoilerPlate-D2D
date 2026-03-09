@@ -1,0 +1,13 @@
+{
+  "name": "claude-token-gauge",
+  "version": "1.0.0",
+  "description": "Real-time token usage gauge for Claude Code sessions — stay under your threshold",
+  "main": "gauge.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node gauge.mjs",
+    "dev": "node gauge.mjs --debug"
+  },
+  "keywords": ["claude", "token", "usage", "otel", "monitoring"],
+  "license": "MIT"
+}
